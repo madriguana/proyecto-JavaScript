@@ -1,0 +1,40 @@
+body { 
+    font-family: 'Inter', sans-serif; 
+    background: linear-gradient(135deg, #1a1a2e, #16213e); 
+    color: white; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 50px; 
+    min-height: 100vh;
+}
+
+h1 { 
+    font-size: 2.5rem; 
+    margin-bottom: 30px; 
+    letter-spacing: 2px; 
+}
+
+ul { 
+    list-style: none; 
+    padding: 0; 
+    width: 100%; 
+    max-width: 400px; 
+}
+
+li { 
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 12px 0; 
+    padding: 20px; 
+    border-radius: 12px; 
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+li:hover { 
+    background: rgba(231, 76, 60, 0.8); 
+    transform: scale(1.05); 
+}
